@@ -1,0 +1,45 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 60px;
+    font-family: verdana, sans-serif;
+    background-color: #f5f6fa;
+    color: #222;
+}
+
+.counter-app {
+    width: 320px;
+}
+
+.counter-text {
+    width: 100%;
+    height: 100px;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    font-family: inherit;
+    resize: none;
+    box-sizing: border-box;
+}
+
+.counter-info {
+    margin-top: 8px;
+    text-align: right;
+    font-size: 13px;
+    color: #888;
+}
+
+.counter-count {
+    font-weight: bold;
+    transition: color 0.15s ease;
+}
+
+.counter-count.warning {
+    color: #e67e22;
+}
+
+.counter-count.full {
+    color: #e74c3c;
+}
