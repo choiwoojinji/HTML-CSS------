@@ -1,0 +1,44 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 60px;
+    font-family: verdana, sans-serif;
+    background-color: #f5f6fa;
+    color: #222;
+}
+
+.tabs {
+    width: 320px;
+}
+
+.tab-header {
+    display: flex;
+    border-bottom: 2px solid #ddd;
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 10px 0;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 14px;
+    color: #888;
+}
+
+.tab-btn.active {
+    color: #3498db;
+    font-weight: bold;
+    border-bottom: 2px solid #3498db;
+}
+
+.tab-panel {
+    display: none;
+    padding: 20px 4px;
+    line-height: 1.5;
+}
+
+.tab-panel.active {
+    display: block;
+}
