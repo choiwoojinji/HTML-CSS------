@@ -1,0 +1,38 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 60px;
+    font-family: verdana, sans-serif;
+    background-color: #f5f6fa;
+    color: #222;
+}
+
+.copy-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 18px;
+    background-color: #2d2d2d;
+    border-radius: 8px;
+}
+
+.copy-text {
+    color: #f1f1f1;
+    font-size: 15px;
+}
+
+.copy-btn {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: #3498db;
+    color: #fff;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.copy-btn.copied {
+    background-color: #2ecc71;
+}
