@@ -1,0 +1,87 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 60px;
+    margin: 0;
+    font-family: verdana, sans-serif;
+    background-color: #1b1d2a;
+    color: #fff;
+}
+
+.clock-app {
+    width: 320px;
+    background: #242740;
+    padding: 24px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+    text-align: center;
+}
+
+.clock-time {
+    font-size: 42px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-variant-numeric: tabular-nums;
+}
+
+.clock-date {
+    margin-top: 6px;
+    font-size: 14px;
+    color: #9aa0c3;
+}
+
+.clock-alarm {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 24px;
+}
+
+.clock-alarm label {
+    font-size: 13px;
+    color: #c7cae8;
+}
+
+.clock-alarm input[type="time"] {
+    padding: 6px 8px;
+    border: 1px solid #44486b;
+    border-radius: 6px;
+    background: #1b1d2a;
+    color: #fff;
+}
+
+.clock-alarm button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    background: #5a6cf0;
+    color: #fff;
+    cursor: pointer;
+    transition: filter 0.15s ease;
+}
+
+.clock-alarm button:hover {
+    filter: brightness(1.15);
+}
+
+.clock-alarm-status {
+    margin-top: 12px;
+    font-size: 13px;
+    color: #9aa0c3;
+}
+
+.clock-alarm-status.ringing {
+    color: #ff6b6b;
+    animation: blink 1s ease-in-out infinite;
+}
+
+@keyframes blink {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.3;
+    }
+}
