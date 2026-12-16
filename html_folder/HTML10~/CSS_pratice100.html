@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../CSS10~/style100.css">
+</head>
+<body>
+    <h1>RGB 색상 믹서 연습</h1>
+
+    <div class="mixer-app">
+        <div class="mixer-preview" id="mixer-preview"></div>
+        <div class="mixer-hex" id="mixer-hex">#808080</div>
+
+        <div class="mixer-slider">
+            <label for="slider-r">R</label>
+            <input type="range" id="slider-r" min="0" max="255" value="128">
+            <span class="mixer-value" id="value-r">128</span>
+        </div>
+        <div class="mixer-slider">
+            <label for="slider-g">G</label>
+            <input type="range" id="slider-g" min="0" max="255" value="128">
+            <span class="mixer-value" id="value-g">128</span>
+        </div>
+        <div class="mixer-slider">
+            <label for="slider-b">B</label>
+            <input type="range" id="slider-b" min="0" max="255" value="128">
+            <span class="mixer-value" id="value-b">128</span>
+        </div>
+
+        <button type="button" id="mixer-copy">HEX 복사</button>
+        <p class="mixer-status" id="mixer-status"></p>
+    </div>
+
+    <script src="../../pratice100.js"></script>
+</body>
+</html>
