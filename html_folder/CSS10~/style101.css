@@ -1,0 +1,48 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 60px;
+    margin: 0;
+    font-family: verdana, sans-serif;
+    background-color: #1b1d2a;
+    color: #fff;
+}
+
+.rating-app {
+    width: 320px;
+    background: #242740;
+    padding: 28px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+    text-align: center;
+}
+
+.rating-stars {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+}
+
+.star {
+    font-size: 36px;
+    color: #44486b;
+    cursor: pointer;
+    transition: color 0.15s ease, transform 0.1s ease;
+}
+
+.star:hover {
+    transform: scale(1.15);
+}
+
+.star.hover,
+.star.selected {
+    color: #ffd24d;
+}
+
+.rating-label {
+    margin-top: 16px;
+    font-size: 14px;
+    color: #9aa0c3;
+    min-height: 16px;
+}
