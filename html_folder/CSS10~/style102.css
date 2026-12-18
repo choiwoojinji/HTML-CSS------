@@ -1,0 +1,70 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 60px;
+    margin: 0;
+    font-family: verdana, sans-serif;
+    background-color: #1b1d2a;
+    color: #fff;
+}
+
+.rps-app {
+    width: 360px;
+    background: #242740;
+    padding: 28px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+    text-align: center;
+}
+
+.rps-score {
+    display: flex;
+    justify-content: space-around;
+    font-size: 14px;
+    color: #9aa0c3;
+    margin-bottom: 20px;
+}
+
+.rps-score strong {
+    font-size: 20px;
+    color: #fff;
+    margin-left: 6px;
+}
+
+.rps-choices {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+}
+
+.rps-choice {
+    width: 64px;
+    height: 64px;
+    font-size: 28px;
+    border: none;
+    border-radius: 50%;
+    background: #353a5c;
+    cursor: pointer;
+    transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.rps-choice:hover {
+    transform: scale(1.1);
+    background-color: #44486b;
+}
+
+.rps-choice.win {
+    background-color: #3ecf8e;
+}
+
+.rps-choice.lose {
+    background-color: #ff6b6b;
+}
+
+.rps-result {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #9aa0c3;
+    min-height: 16px;
+}
