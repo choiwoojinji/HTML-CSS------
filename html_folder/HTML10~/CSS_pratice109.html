@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../CSS10~/style109.css">
+</head>
+<body>
+    <h1>회원가입 폼 유효성 검사</h1>
+
+    <form class="signup-wrap" id="signupForm" novalidate>
+        <div class="field">
+            <label for="username">이름</label>
+            <input type="text" id="username" placeholder="이름을 입력하세요" />
+            <p class="error" id="usernameError"></p>
+        </div>
+
+        <div class="field">
+            <label for="email">이메일</label>
+            <input type="text" id="email" placeholder="example@email.com" />
+            <p class="error" id="emailError"></p>
+        </div>
+
+        <div class="field">
+            <label for="password">비밀번호</label>
+            <input type="password" id="password" placeholder="8자 이상 입력하세요" />
+            <p class="error" id="passwordError"></p>
+        </div>
+
+        <div class="field">
+            <label for="passwordConfirm">비밀번호 확인</label>
+            <input type="password" id="passwordConfirm" placeholder="비밀번호를 다시 입력하세요" />
+            <p class="error" id="passwordConfirmError"></p>
+        </div>
+
+        <button type="submit" class="btn" id="submitBtn" disabled>가입하기</button>
+        <p class="result" id="result"></p>
+    </form>
+
+    <script src="../../pratice109.js"></script>
+</body>
+</html>
