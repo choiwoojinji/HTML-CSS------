@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../CSS10~/style110.css">
+</head>
+<body>
+    <h1>캔버스 그림판</h1>
+
+    <div class="pad-wrap">
+        <div class="toolbar">
+            <div class="colors" id="colors">
+                <button class="color-dot" style="background-color:#ffffff" data-color="#ffffff"></button>
+                <button class="color-dot" style="background-color:#ff6b6b" data-color="#ff6b6b"></button>
+                <button class="color-dot" style="background-color:#3ecf8e" data-color="#3ecf8e"></button>
+                <button class="color-dot" style="background-color:#4dabf7" data-color="#4dabf7"></button>
+                <button class="color-dot" style="background-color:#ffd43b" data-color="#ffd43b"></button>
+            </div>
+
+            <label class="size-label">
+                굵기
+                <input type="range" id="brushSize" min="1" max="30" value="4" />
+            </label>
+
+            <button class="btn" id="eraserBtn">지우개</button>
+            <button class="btn" id="clearBtn">전체 지우기</button>
+        </div>
+
+        <canvas id="board" width="600" height="400"></canvas>
+    </div>
+
+    <script src="../../pratice110.js"></script>
+</body>
+</html>
