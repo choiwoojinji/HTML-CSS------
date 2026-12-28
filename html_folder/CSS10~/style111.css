@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    font-family: verdana, sans-serif;
+    background-color: #1a1a2e;
+    color: #fff;
+}
+
+h1 {
+    text-align: center;
+    padding-top: 30px;
+    font-size: 22px;
+}
+
+.todo-wrap {
+    max-width: 420px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #26264a;
+    border-radius: 12px;
+}
+
+.todo-form {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.todo-form input {
+    flex: 1;
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid #3a3a5e;
+    background-color: #1a1a2e;
+    color: #fff;
+    font-size: 14px;
+}
+
+.todo-form input:focus {
+    outline: none;
+    border-color: #3ecf8e;
+}
+
+.btn {
+    border: none;
+    border-radius: 6px;
+    padding: 10px 16px;
+    font-size: 13px;
+    cursor: pointer;
+    color: #1a1a2e;
+    background-color: #3ecf8e;
+    transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+    background-color: #35b67c;
+}
+
+.todo-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    background-color: #1a1a2e;
+    border-radius: 6px;
+    cursor: grab;
+    transition: opacity 0.2s ease, transform 0.15s ease;
+}
+
+.todo-item.dragging {
+    opacity: 0.4;
+}
+
+.todo-item.drag-over {
+    border: 1px dashed #3ecf8e;
+}
+
+.todo-item span {
+    flex: 1;
+    word-break: break-all;
+}
+
+.todo-item.done span {
+    text-decoration: line-through;
+    color: #8a8ab0;
+}
+
+.todo-item .remove-btn {
+    border: none;
+    background: none;
+    color: #ff6b6b;
+    font-size: 16px;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.hint {
+    margin-top: 14px;
+    font-size: 12px;
+    color: #8a8ab0;
+    text-align: center;
+}
